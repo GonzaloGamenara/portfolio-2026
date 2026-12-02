@@ -158,7 +158,6 @@ export const experience = [
       en: ["Full store management: staff, cash, supplier purchasing and inventory control."],
     },
   },
-  },
 ];
 
 export const education = [
