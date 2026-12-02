@@ -12,6 +12,7 @@ import ProjectModal from "../components/ProjectModal";
 import SectionTitle from "../components/SectionTitle";
 import { Socials } from "../components/Layout";
 import TiltPhoto from "../components/TiltPhoto";
+import CaseCallout from "../components/CaseCallout";
 
 const statColors = ["bg-yellow", "bg-pink", "bg-green", "bg-blue"];
 
@@ -99,6 +100,11 @@ export default function Home() {
             </div>
           ))}
         </dl>
+      </section>
+
+      {/* PROFESSIONAL CASE STUDY */}
+      <section aria-label={t({ es: "Caso de estudio", en: "Case study" })} className="container-page pb-16 md:pb-24">
+        <CaseCallout />
       </section>
 
       {/* FEATURED PROJECTS */}

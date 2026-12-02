@@ -19,7 +19,7 @@ export default function CV() {
   const { t, s, lang } = usePreferences();
   usePageMeta(`${s.meta.cv} · ${profile.name}`, s.meta.homeDesc);
   const L = (es, en) => (lang === "es" ? es : en);
-  const selected = projects.slice(0, 4);
+  const selected = projects.slice(0, 3);
 
   return (
     <main className="min-h-dvh bg-neutral-100 py-8 text-black print:bg-white print:py-0">
@@ -52,7 +52,7 @@ export default function CV() {
           <div className="flex flex-col gap-4">
             <Block title={L("Experiencia", "Experience")}>
               <ul className="space-y-2.5">
-                {experience.map((job) => (
+                {experience.filter((job) => !job.cvHide).map((job) => (
                   <li key={job.id} className="break-inside-avoid">
                     <div className="flex justify-between gap-2">
                       <strong className="text-[12.5px]">{t(job.role)}</strong>
@@ -62,7 +62,7 @@ export default function CV() {
                     </div>
                     <p className="text-[11px] font-medium text-neutral-600">{t(job.company)}</p>
                     <ul className="mt-1 list-disc space-y-0.5 pl-4">
-                      {t(job.bullets).map((b) => (
+                      {(job.cvCompact ? [] : job.cvBullets ? job.cvBullets.map((i) => t(job.bullets)[i]) : t(job.bullets)).map((b) => (
                         <li key={b}>{b}</li>
                       ))}
                     </ul>

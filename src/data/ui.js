@@ -11,9 +11,9 @@ export const ui = {
     langSwitch: "Switch to English",
     footer: "Hecho con React, Tailwind y mucho café.",
     meta: {
-      home: "Gonzalo Gamenara · Desarrollador Full Stack",
+      home: "Gonzalo Gamenara · Analista Funcional y Desarrollador Full Stack",
       homeDesc:
-        "Portfolio de Gonzalo Gamenara, desarrollador Full Stack en Buenos Aires: PHP/Laravel, Node.js, MySQL, Azure, React, Next.js y TypeScript, más análisis de datos con SQL, Python y Power BI.",
+        "Portfolio de Gonzalo Gamenara, analista funcional y desarrollador full stack en Buenos Aires: relevamiento de procesos y desarrollo de punta a punta con React, PHP, MySQL y Power BI.",
       about: "Trayectoria",
       aboutDesc: "Experiencia, formación, certificaciones y habilidades de Gonzalo Gamenara.",
       projects: "Proyectos",
@@ -58,6 +58,7 @@ export const ui = {
         "Hago de puente entre negocio y tecnología: relevo requisitos con quien usa el producto, lo diseño, lo programo y mido si funciona.",
       credential: "Ver credencial",
       current: "Actual",
+      readCase: "Leer el caso de estudio",
     },
     projects: {
       title: "Proyectos",
@@ -123,9 +124,9 @@ export const ui = {
     langSwitch: "Cambiar a español",
     footer: "Built with React, Tailwind and lots of coffee.",
     meta: {
-      home: "Gonzalo Gamenara · Full Stack Developer",
+      home: "Gonzalo Gamenara · Functional Analyst & Full Stack Developer",
       homeDesc:
-        "Portfolio of Gonzalo Gamenara, Full Stack developer in Buenos Aires: PHP/Laravel, Node.js, MySQL, Azure, React, Next.js and TypeScript, plus data analysis with SQL, Python and Power BI.",
+        "Portfolio of Gonzalo Gamenara, functional analyst and full stack developer in Buenos Aires: process analysis and end-to-end development with React, PHP, MySQL and Power BI.",
       about: "Background",
       aboutDesc: "Experience, education, certifications and skills of Gonzalo Gamenara.",
       projects: "Projects",
@@ -169,6 +170,7 @@ export const ui = {
         "I bridge business and tech: I gather requirements with the people who use the product, design it, build it and measure whether it works.",
       credential: "View credential",
       current: "Current",
+      readCase: "Read the case study",
     },
     projects: {
       title: "Projects",

@@ -1,4 +1,5 @@
-import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { usePreferences } from "../context/preferences";
 import { certifications, education, experience, languages, profile, skills, softSkills } from "../data/profile";
 import usePageMeta from "../hooks/usePageMeta";
@@ -51,6 +52,7 @@ export default function About() {
                   t(job.company)
                 )}
               </p>
+              {job.intro && <p className="mt-3 leading-relaxed">{t(job.intro)}</p>}
               <ul className="mt-4 space-y-2.5">
                 {t(job.bullets).map((b) => (
                   <li key={b} className="flex gap-3 leading-relaxed text-muted">
@@ -59,6 +61,11 @@ export default function About() {
                   </li>
                 ))}
               </ul>
+              {job.caseStudy && (
+                <Link viewTransition to={job.caseStudy} className="btn btn-secondary mt-5">
+                  {s.about.readCase} <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+              )}
             </li>
           ))}
         </ol>
