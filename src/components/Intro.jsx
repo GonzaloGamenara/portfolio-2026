@@ -16,8 +16,8 @@ function shouldPlay() {
     /* storage blocked: play once per page load */
   }
   const url = new URL(window.location.href);
-  if (url.searchParams.has("nointro") || url.pathname.startsWith("/cv"))
-    return false;
+  // only on the home page: a recruiter landing on a deep link goes straight to the content
+  if (url.searchParams.has("nointro") || url.pathname !== "/") return false;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
     return false;
   return true;

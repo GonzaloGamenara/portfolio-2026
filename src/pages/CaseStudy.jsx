@@ -65,12 +65,9 @@ export default function CaseStudy() {
         <p className="mt-4 inline-block border-2 border-dashed border-line px-3 py-1.5 font-mono text-xs">{t(cs.note)}</p>
       </header>
 
-      <dl data-reveal className="card mt-12 grid grid-cols-2 lg:grid-cols-4">
+      <dl data-reveal className="card mt-12 grid grid-cols-2 gap-[2px] overflow-hidden bg-line sm:grid-cols-3 lg:grid-cols-5">
         {cs.facts.map((f, i) => (
-          <div
-            key={i}
-            className={`flex flex-col gap-1 p-5 ${i % 2 ? "border-l-2 border-line" : ""} ${i > 1 ? "border-t-2 border-line lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2" : ""}`}
-          >
+          <div key={i} className={`flex flex-col gap-1 bg-surface p-5 ${i === cs.facts.length - 1 && cs.facts.length % 2 ? "col-span-2 sm:col-span-1" : ""}`}>
             <dt className="order-2 text-sm text-muted">{t(f.label)}</dt>
             <dd className="order-1 font-mono text-lg font-bold break-words sm:text-xl">{t(f.value)}</dd>
           </div>

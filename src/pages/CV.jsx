@@ -37,7 +37,7 @@ export default function CV() {
           <div>
             <h1 className="text-[30px] leading-none font-semibold tracking-tight">{profile.name}</h1>
             <p className="mt-1.5 text-[15px] font-bold">{t(profile.role)}</p>
-            <p className="mt-1 max-w-[120mm] text-[11.5px]">{t(profile.summary)}</p>
+            <p className="mt-1 max-w-[120mm] text-[11.5px]">{t(profile.cvSummary ?? profile.summary)}</p>
           </div>
           <ul className="shrink-0 space-y-0.5 text-right text-[11px]">
             <li>{profile.email}</li>
