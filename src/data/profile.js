@@ -35,8 +35,8 @@ export const profile = {
     en: "Functional analyst and full stack developer. At Shell - Deheza S.A. I'm in charge of developing the internal management platform the whole company uses: from discovery with each team to the solution in production.",
   },
   pitch: {
-    es: "Antes de programar lideré equipos en comercio y gastronomía. Eso me dejó algo que no se aprende en un tutorial: pensar el software como una herramienta para el negocio, hablar con usuarios reales y entregar bajo presión.",
-    en: "Before coding I led teams in retail and hospitality. That taught me something no tutorial does: treating software as a tool for the business, talking to real users and shipping under pressure.",
+    es: "Antes de programar lideré equipos en comercio. Eso me dejó algo que no se aprende en un tutorial: pensar el software como una herramienta para el negocio, hablar con usuarios reales y entregar bajo presión.",
+    en: "Before coding I led teams in retail. That taught me something no tutorial does: treating software as a tool for the business, talking to real users and shipping under pressure.",
   },
 };
 
@@ -158,18 +158,6 @@ export const experience = [
       en: ["Full store management: staff, cash, supplier purchasing and inventory control."],
     },
   },
-  {
-    id: "asterix",
-    cvCompact: true, // one line on the CV, no bullets
-    role: { es: "Jefe de Barra", en: "Head Bartender" },
-    company: "Asterix Bar",
-    start: { es: "Abr 2018", en: "Apr 2018" },
-    end: { es: "Ene 2020", en: "Jan 2020" },
-    accent: "bg-orange",
-    bullets: {
-      es: ["Coordinación del equipo de barra en noches de alto volumen y atención al público bajo presión."],
-      en: ["Led the bar team on high-volume nights, with customer service under pressure."],
-    },
   },
 ];
 
