@@ -1,26 +1,26 @@
-// Case study of the professional work at Deheza S.A. Written without code, screenshots,
-// names, amounts or internal URLs (confidentiality). Numbers are the ones cleared for use.
+// Anonymised case study of professional work. Deliberately generic: no company name,
+// figures, internal procedures, security details, people or screenshots.
 
 export const caseStudy = {
-  slug: "reclamos",
+  slug: "digitalizacion",
   eyebrow: { es: "Caso de estudio · Trabajo profesional", en: "Case study · Professional work" },
   title: {
-    es: "De mails y Excel a un circuito auditable",
-    en: "From email and Excel to an auditable workflow",
+    es: "De mails y planillas a un circuito con trazabilidad",
+    en: "From email and spreadsheets to a traceable workflow",
   },
   lead: {
-    es: "Cómo digitalicé la gestión de reclamos por contaminación de combustible en una red de 39 estaciones de servicio, como analista funcional y único desarrollador de la intranet de Deheza S.A.",
-    en: "How I digitised fuel-contamination claims across a network of 39 service stations, as functional analyst and sole developer of the Deheza S.A. intranet.",
+    es: "Cómo encaro la digitalización de un proceso de negocio en el que intervienen varias áreas: del relevamiento a la puesta en producción.",
+    en: "How I approach digitising a business process that involves several teams: from discovery to production.",
   },
   note: {
-    es: "Sin capturas ni código: el sistema es interno. Los diagramas son propios y simplificados.",
-    en: "No screenshots or code: the system is internal. Diagrams are my own, simplified.",
+    es: "Caso anonimizado: sin nombres, cifras, capturas ni detalles internos. Los esquemas son propios y simplificados.",
+    en: "Anonymised case: no names, figures, screenshots or internal details. Diagrams are my own, simplified.",
   },
   facts: [
-    { value: "~500", label: { es: "casos (2025–2026)", en: "cases (2025–2026)" } },
-    { value: "39", label: { es: "estaciones", en: "stations" } },
-    { value: "7", label: { es: "áreas involucradas", en: "teams involved" } },
-    { value: { es: "Producción", en: "Production" }, label: { es: "estado actual", en: "current status" } },
+    { value: { es: "Análisis + desarrollo", en: "Analysis + build" }, label: { es: "mi rol", en: "my role" } },
+    { value: "React · PHP · SQL", label: { es: "stack", en: "stack" } },
+    { value: { es: "Varias áreas", en: "Several teams" }, label: { es: "involucradas", en: "involved" } },
+    { value: { es: "En uso", en: "Live" }, label: { es: "estado", en: "status" } },
   ],
   sections: [
     {
@@ -28,12 +28,10 @@ export const caseStudy = {
       title: { es: "El problema", en: "The problem" },
       body: {
         es: [
-          "Cuando un cliente sufre una contaminación de combustible en una estación, el caso pasa por muchas manos: el reclamo, el arreglo del vehículo, los gastos, las aprobaciones, el pago y una carta de resarcimiento.",
-          "Todo eso se manejaba por mail y con Excels sueltos. No había trazabilidad, no se podía auditar quién aprobó qué y nadie confiaba del todo en los datos. Son entre 15 y 35 casos por mes.",
+          "Un proceso que pasaba por varias áreas se gestionaba por mail y con planillas sueltas. Cada caso dependía de quién tenía el último archivo y era difícil saber en qué estado estaba o quién había hecho qué.",
         ],
         en: [
-          "When a customer suffers fuel contamination at a station, the case goes through many hands: the claim, the vehicle repair, expenses, approvals, payment and a compensation letter.",
-          "All of it lived in email threads and loose spreadsheets. There was no traceability, no way to audit who approved what, and little trust in the data. That's 15 to 35 cases a month.",
+          "A process that went through several teams was run over email and loose spreadsheets. Each case depended on who had the latest file, and it was hard to know its status or who had done what.",
         ],
       },
     },
@@ -42,14 +40,12 @@ export const caseStudy = {
       title: { es: "El análisis", en: "The analysis" },
       body: {
         es: [
-          "Relevé el proceso real con Operaciones, Contabilidad, Legales, Finanzas, RR.HH., Gerentes de Zona y Jefes de Estación, y lo puse por escrito en un documento de relevamiento y diseño que presenté y validé con cada área antes de programar.",
-          "Acordé el recorte de alcance con Contabilidad y Legales, y diseñé los accesos por arquetipos de usuario: quién ve, carga, aprueba y paga cada caso, según su zona y su estación.",
-          "Después de la salida a producción, relevé, prioricé y entregué un segundo paquete de mejoras pedidas por las áreas.",
+          "Relevé el proceso con cada área involucrada para entender cómo funcionaba en la práctica, no solo en el papel. Lo puse por escrito en un documento de relevamiento y diseño, y lo validé con los usuarios antes de programar.",
+          "Acordamos un alcance inicial acotado y definimos los permisos por perfil: qué puede ver y hacer cada persona según su rol.",
         ],
         en: [
-          "I mapped the real process with Operations, Accounting, Legal, Finance, HR, Area Managers and Station Managers, and wrote it up as a requirements and design document that I presented and validated with each team before coding.",
-          "I agreed the scope cut with Accounting and Legal, and designed access by user archetype: who can see, create, approve and pay each case, depending on their area and station.",
-          "After go-live, I gathered, prioritised and shipped a second batch of improvements requested by the teams.",
+          "I mapped the process with every team involved to understand how it worked in practice, not just on paper. I wrote it up as a requirements and design document and validated it with users before coding.",
+          "We agreed on a focused first scope and defined permissions by profile: what each person can see and do depending on their role.",
         ],
       },
     },
@@ -57,29 +53,23 @@ export const caseStudy = {
       id: "solucion",
       title: { es: "La solución", en: "The solution" },
       body: {
-        es: [
-          "Construí el circuito completo, del modelo de datos a la pantalla, con React en el front, una API propia en PHP y MariaDB:",
-        ],
-        en: ["I built the whole workflow, from the data model to the UI, with React on the front end, our own PHP API and MariaDB:"],
+        es: ["Construí el circuito completo, del modelo de datos a la pantalla:"],
+        en: ["I built the whole workflow, from the data model to the UI:"],
       },
       list: {
         es: [
-          "Alta guiada del caso con adjuntos organizados por tipo (incluidas fotos del celular).",
-          "Aprobación por votos con umbral según el monto, con reemplazos cuando alguien no está.",
-          "Bandejas de aprobaciones y de pagos, y una vista para Finanzas.",
-          "Carta de resarcimiento lista para imprimir.",
-          "Datos bancarios cifrados y borrado automático cuando ya no hacen falta.",
-          "Auditoría de exportaciones (quién, desde dónde y con qué rol), avisos por mail y cierre automático.",
-          "Datos para Power BI y migración de los casos abiertos del sistema anterior, con pruebas automatizadas del circuito.",
+          "Carga guiada de cada caso, con sus documentos adjuntos.",
+          "Etapas con responsables claros y bandejas de trabajo según el rol.",
+          "Historial de cada caso: quién hizo qué y cuándo.",
+          "Avisos automáticos en los cambios de etapa.",
+          "Datos ordenados y listos para los reportes del área.",
         ],
         en: [
-          "Guided case creation with attachments organised by type (including phone photos).",
-          "Vote-based approval with an amount threshold, plus stand-ins when someone is away.",
-          "Approval and payment queues, and a view for Finance.",
-          "A print-ready compensation letter.",
-          "Encrypted bank details, automatically purged when no longer needed.",
-          "Export audit trail (who, from where and with which role), email notifications and automatic closing.",
-          "A Power BI data feed and migration of open cases from the old system, with automated tests of the workflow.",
+          "Guided case entry with its attached documents.",
+          "Stages with clear owners and role-based work queues.",
+          "A history for each case: who did what and when.",
+          "Automatic notifications on stage changes.",
+          "Clean data, ready for the team's reports.",
         ],
       },
     },
@@ -88,29 +78,28 @@ export const caseStudy = {
       title: { es: "El resultado", en: "The outcome" },
       body: {
         es: [
-          "El proceso pasó de mails y Excel a un circuito único, auditable y con permisos por rol, conectado a Power BI. Hoy está en producción y las mejoras del segundo paquete ya están entregadas.",
+          "El proceso pasó a vivir en un solo lugar, con trazabilidad y permisos por rol. Después de la puesta en marcha seguí relevando y sumando las mejoras que pidieron los usuarios.",
         ],
         en: [
-          "The process went from email and Excel to a single, auditable workflow with role-based permissions, connected to Power BI. It is in production today, and the second batch of improvements has shipped.",
+          "The process now lives in one place, with traceability and role-based permissions. After go-live I kept gathering and shipping the improvements users asked for.",
         ],
       },
     },
   ],
-  // the process I follow for every module
   method: [
     { es: "Relevamiento", en: "Discovery" },
     { es: "Documento de diseño", en: "Design doc" },
-    { es: "Presentación al área", en: "Review with the team" },
+    { es: "Validación con el área", en: "Review with the team" },
     { es: "Implementación", en: "Build" },
     { es: "Pruebas", en: "Testing" },
-    { es: "Producción", en: "Release" },
+    { es: "Puesta en marcha", en: "Release" },
     { es: "Seguimiento", en: "Follow-up" },
   ],
   flow: [
-    { es: "Alta del caso", en: "Case created" },
-    { es: "Aprobación por votos", en: "Vote-based approval" },
-    { es: "Pago", en: "Payment" },
-    { es: "Carta de resarcimiento", en: "Compensation letter" },
+    { es: "Carga", en: "Entry" },
+    { es: "Revisión", en: "Review" },
+    { es: "Aprobación", en: "Approval" },
+    { es: "Gestión", en: "Handling" },
     { es: "Cierre", en: "Closed" },
   ],
   permissions: {
@@ -118,58 +107,22 @@ export const caseStudy = {
       { es: "Ver", en: "View" },
       { es: "Cargar", en: "Create" },
       { es: "Aprobar", en: "Approve" },
-      { es: "Pagar", en: "Pay" },
+      { es: "Gestionar", en: "Handle" },
     ],
     scopes: [
-      { es: "Su estación", en: "Own station" },
-      { es: "Su zona", en: "Own area" },
-      { es: "Toda la red", en: "Whole network" },
+      { es: "Lo propio", en: "Own items" },
+      { es: "Su sector", en: "Own team" },
+      { es: "Todo", en: "Everything" },
     ],
   },
   stack: [
-    { name: "React", where: { es: "Front, en Cloudflare Pages", en: "Front end, on Cloudflare Pages" } },
-    { name: "PHP 8", where: { es: "API propia, sin framework", en: "Own API, no framework" } },
-    { name: "MariaDB", where: { es: "Modelo de datos y vistas para BI", en: "Data model and BI views" } },
-    { name: "Power BI", where: { es: "Tableros del equipo de BI", en: "BI team dashboards" } },
+    { name: "React", where: { es: "Interfaz", en: "Interface" } },
+    { name: "PHP", where: { es: "API", en: "API" } },
+    { name: "SQL", where: { es: "Datos y reglas de negocio", en: "Data and business rules" } },
+    { name: "Power BI", where: { es: "Reportes", en: "Reports" } },
   ],
-  // the rest of the work, with honest status
-  more: {
-    title: { es: "Otros módulos que construí", en: "Other modules I built" },
-    items: [
-      {
-        title: { es: "Sincronización de nómina", en: "Payroll sync" },
-        text: { es: "Nómina sincronizada con las cuentas de la intranet: 1.150 cuentas activas.", en: "Payroll synced with intranet accounts: 1,150 active accounts." },
-        status: "prod",
-      },
-      {
-        title: { es: "Auditorías de tienda", en: "Store audits" },
-        text: { es: "Reemplazo de una PowerApp por un módulo propio, con acceso para un proveedor externo.", en: "Replaced a PowerApp with our own module, with access for an external provider." },
-        status: "prod",
-      },
-      {
-        title: { es: "Seguridad", en: "Security" },
-        text: { es: "Auditoría con 40 hallazgos; críticos contenidos en producción.", en: "Audit with 40 findings; critical ones contained in production." },
-        status: "prod",
-      },
-      {
-        title: { es: "Rendimiento", en: "Performance" },
-        text: { es: "Reporte de personal de ~40 s a instantáneo (índices y SQL).", en: "Staff report from ~40 s to instant (indexes and SQL)." },
-        status: "prod",
-      },
-      {
-        title: { es: "Ausentismos y Medicina Ocupacional", en: "Absences & Occupational Health" },
-        text: { es: "Plan de 12 entregas con confidencialidad de datos de salud.", en: "12-delivery plan with health-data confidentiality." },
-        status: "stage",
-      },
-      {
-        title: { es: "Motor de capacitaciones", en: "Training engine" },
-        text: { es: "Asignación de cursos por rol y estación, y curso virtual con examen corregido en el servidor.", en: "Course assignment by role and station, plus an online course with server-side grading." },
-        status: "stage",
-      },
-    ],
-  },
   ai: {
-    es: "Trabajo con desarrollo asistido por IA, con revisión propia de cada cambio contra las reglas de negocio.",
-    en: "I use AI-assisted development, reviewing every change myself against the business rules.",
+    es: "Trabajo con desarrollo asistido por IA, con revisión propia de cada cambio.",
+    en: "I use AI-assisted development, reviewing every change myself.",
   },
 };

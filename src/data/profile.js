@@ -18,16 +18,16 @@ export const profile = {
     en: "Functional Analyst & Full Stack Developer",
   },
   availability: {
-    es: "Hoy en Deheza S.A. · red de estaciones Shell",
-    en: "Currently at Deheza S.A. · Shell station network",
+    es: "Disponible para remoto o híbrido",
+    en: "Open to remote or hybrid",
   },
   headline: {
-    es: "Me siento con el área, entiendo el proceso real y construyo la solución completa.",
-    en: "I sit down with the team, understand the real process and build the whole solution.",
+    es: "Entiendo el proceso, lo pongo por escrito y construyo la solución.",
+    en: "I understand the process, write it down and build the solution.",
   },
   summary: {
-    es: "Soy el único desarrollador de la intranet corporativa de Deheza S.A., red de 39 estaciones de servicio Shell, que usan ~1.150 personas. Relevo procesos con las áreas, los documento y valido, y construyo la solución de punta a punta con React, PHP y MySQL. En paralelo llevo EntreVetas, mi emprendimiento de muebles, y estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
-    en: "I'm the only developer of the corporate intranet at Deheza S.A., a network of 39 Shell service stations, used by ~1,150 people. I gather requirements with each team, document and validate them, and build the solution end to end with React, PHP and MySQL. On the side I run EntreVetas, my furniture business, and study a Software Development degree at UNSAM.",
+    es: "Trabajo junto a las áreas de negocio para entender cómo funcionan sus procesos, los documento y los transformo en software, del modelo de datos a la pantalla. Desarrollo con React, PHP y SQL, y estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
+    en: "I work with business teams to understand how their processes really work, document them and turn them into software, from the data model to the screen. I build with React, PHP and SQL, and study a Software Development degree at UNSAM.",
   },
   pitch: {
     es: "Antes de programar lideré equipos en comercio y gastronomía. Eso me dejó algo que no se aprende en un tutorial: pensar el software como una herramienta para el negocio, hablar con usuarios reales y entregar bajo presión.",
@@ -35,51 +35,58 @@ export const profile = {
   },
 };
 
+// "What I bring": value cards on the home page (no figures about employers)
 export const stats = [
-  { value: "1.150", label: { es: "Usuarios en la intranet que desarrollo", en: "Users on the intranet I build" } },
-  { value: "500", label: { es: "Casos que pasaron de mail y Excel a un circuito", en: "Cases moved from email & Excel to a workflow" } },
-  { value: "7", label: { es: "Áreas con las que relevé procesos", en: "Teams I gathered requirements with" } },
-  { value: "140", label: { es: "Migraciones de base versionadas", en: "Versioned database migrations" } },
+  {
+    value: { es: "Relevo", en: "Discover" },
+    label: { es: "Me siento con las áreas, entiendo el proceso real y valido antes de programar.", en: "I sit with the teams, understand the real process and validate before coding." },
+  },
+  {
+    value: { es: "Documento", en: "Document" },
+    label: { es: "Requerimientos, reglas de negocio y diseño por escrito, claros para todos.", en: "Requirements, business rules and design in writing, clear for everyone." },
+  },
+  {
+    value: { es: "Construyo", en: "Build" },
+    label: { es: "La solución completa con React, PHP y SQL, del modelo de datos a la pantalla.", en: "The whole solution with React, PHP and SQL, from data model to screen." },
+  },
+  {
+    value: { es: "Entrego", en: "Ship" },
+    label: { es: "En etapas chicas, con pruebas y seguimiento después de la puesta en marcha.", en: "In small steps, with testing and follow-up after go-live." },
+  },
 ];
 
 export const experience = [
   {
     id: "deheza",
     role: { es: "Analista Funcional y Desarrollador Full Stack", en: "Functional Analyst & Full Stack Developer" },
-    company: { es: "Deheza S.A. · red de 39 estaciones de servicio Shell", en: "Deheza S.A. · network of 39 Shell service stations" },
-    caseStudy: "/casos/reclamos",
+    company: "Deheza S.A.",
+    caseStudy: "/casos/digitalizacion",
     start: { es: "Jun 2026", en: "Jun 2026" },
     end: { es: "Presente", en: "Present" },
     current: true,
     accent: "bg-yellow",
     intro: {
-      es: "Único desarrollador de la intranet corporativa (~1.150 usuarios). Tomé una migración a React a medio hacer y sin documentación, la terminé y desde entonces relevo, diseño y construyo los módulos nuevos de punta a punta.",
-      en: "Sole developer of the corporate intranet (~1,150 users). I took over a half-finished, undocumented React migration, finished it, and since then I gather requirements for, design and build every new module end to end.",
+      es: "A cargo del desarrollo de la intranet corporativa: relevo, diseño y construyo los módulos de punta a punta.",
+      en: "In charge of developing the corporate intranet: I gather requirements for, design and build modules end to end.",
     },
     bullets: {
       es: [
-        "Relevé procesos con 7 áreas (Legales, RR.HH., Medicina Laboral, Operaciones, Contabilidad, Finanzas y SSMA) y presenté los documentos de relevamiento y diseño en reuniones de validación antes de implementar.",
-        "Digitalicé la gestión de contaminaciones de combustible (~500 casos, 39 estaciones), que se hacía por mail y Excel: hoy es un circuito en producción con aprobaciones, pagos, datos bancarios cifrados, auditoría y datos para Power BI.",
-        "Automaticé la sincronización de la nómina con las cuentas de usuario y dejé 1.150 cuentas activas sincronizadas en producción.",
-        "Reemplacé una PowerApp de auditorías de tienda por un módulo propio integrado a la intranet, con acceso restringido para un proveedor externo.",
-        "Bajé un reporte de personal de ~40 segundos a instantáneo con índices y la reescritura de consultas SQL.",
-        "Hice una auditoría de seguridad con 40 hallazgos y contuve los críticos en producción: credenciales fuera del código, scripts expuestos eliminados y login endurecido.",
-        "Ordené la entrega en DEV, STAGE y PROD con 140 migraciones versionadas, Docker, pruebas automatizadas y despliegue por rama.",
-        "Planifiqué Ausentismos y Medicina Ocupacional en 12 entregas con criterios legales de confidencialidad de datos de salud (en pruebas).",
+        "Relevé procesos con distintas áreas de la empresa, documenté los requerimientos y los validé con los usuarios antes de implementar.",
+        "Digitalicé procesos que se gestionaban por mail y planillas, convirtiéndolos en circuitos con trazabilidad y permisos por rol.",
+        "Desarrollé módulos completos con React, PHP y MySQL, del modelo de datos a la interfaz.",
+        "Mejoré el rendimiento de reportes optimizando consultas SQL.",
+        "Preparé datos para tableros de Power BI e integré servicios externos mediante APIs REST.",
+        "Trabajé con entornos de desarrollo, pruebas y producción, control de versiones y pruebas automatizadas.",
       ],
       en: [
-        "Gathered requirements with 7 teams (Legal, HR, Occupational Health, Operations, Accounting, Finance and HSE) and presented requirement and design documents in validation meetings before building.",
-        "Digitised fuel-contamination case management (~500 cases, 39 stations), previously handled by email and Excel: now a production workflow with approvals, payments, encrypted bank details, audit trail and Power BI data.",
-        "Automated payroll-to-user-account sync, leaving 1,150 active accounts synced in production.",
-        "Replaced a store-audit PowerApp with a module of our own inside the intranet, with restricted access for an external provider.",
-        "Cut a staff report from ~40 seconds to instant with indexes and rewritten SQL queries.",
-        "Ran a security audit with 40 findings and contained the critical ones in production: credentials out of the code, exposed scripts removed and a hardened login.",
-        "Set up delivery across DEV, STAGE and PROD with 140 versioned migrations, Docker, automated tests and per-branch deploys.",
-        "Planned Absences & Occupational Health in 12 deliveries with legal criteria for health-data confidentiality (in testing).",
+        "Gathered requirements with different teams, documented them and validated them with users before building.",
+        "Digitised processes run over email and spreadsheets into traceable workflows with role-based permissions.",
+        "Built complete modules with React, PHP and MySQL, from data model to UI.",
+        "Improved report performance by optimising SQL queries.",
+        "Prepared data for Power BI dashboards and integrated external services through REST APIs.",
+        "Worked across development, testing and production environments, with version control and automated tests.",
       ],
     },
-    // shorter list for the one-page CV
-    cvBullets: [0, 1, 2, 3, 4, 5, 6],
   },
   {
     id: "entrevetas",
