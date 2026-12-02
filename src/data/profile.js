@@ -26,8 +26,8 @@ export const profile = {
     en: "I understand the process, write it down and build the solution.",
   },
   summary: {
-    es: "Trabajo junto a las áreas de negocio para entender cómo funcionan sus procesos, los documento y los transformo en software, del modelo de datos a la pantalla. Desarrollo con React, PHP y SQL, y estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
-    en: "I work with business teams to understand how their processes really work, document them and turn them into software, from the data model to the screen. I build with React, PHP and SQL, and study a Software Development degree at UNSAM.",
+    es: "Desarrollo la intranet corporativa de Deheza S.A., una red de estaciones de servicio: relevo procesos con las áreas, los documento y construyo la solución completa con React, PHP y MySQL. Estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
+    en: "I build the corporate intranet at Deheza S.A., a network of service stations: I map processes with each team, document them and build the whole solution with React, PHP and MySQL. I study a Software Development degree at UNSAM.",
   },
   pitch: {
     es: "Antes de programar lideré equipos en comercio y gastronomía. Eso me dejó algo que no se aprende en un tutorial: pensar el software como una herramienta para el negocio, hablar con usuarios reales y entregar bajo presión.",
@@ -36,22 +36,23 @@ export const profile = {
 };
 
 // "What I bring": value cards on the home page (no figures about employers)
+// "What I bring": value cards on the home page, each grounded in real work
 export const stats = [
   {
     value: { es: "Relevo", en: "Discover" },
-    label: { es: "Me siento con las áreas, entiendo el proceso real y valido antes de programar.", en: "I sit with the teams, understand the real process and validate before coding." },
+    label: { es: "Con Operaciones, RR.HH., Finanzas y Legales, entre otras áreas, antes de escribir una línea de código.", en: "With Operations, HR, Finance and Legal, among other teams, before writing any code." },
   },
   {
     value: { es: "Documento", en: "Document" },
-    label: { es: "Requerimientos, reglas de negocio y diseño por escrito, claros para todos.", en: "Requirements, business rules and design in writing, clear for everyone." },
+    label: { es: "Relevamientos y diseños por escrito, que presento y valido con cada área.", en: "Written requirements and designs that I present and validate with each team." },
   },
   {
     value: { es: "Construyo", en: "Build" },
-    label: { es: "La solución completa con React, PHP y SQL, del modelo de datos a la pantalla.", en: "The whole solution with React, PHP and SQL, from data model to screen." },
+    label: { es: "Módulos completos como Contaminaciones o Capacitaciones, del modelo de datos a la pantalla.", en: "Full modules like contamination claims or training, from data model to screen." },
   },
   {
     value: { es: "Entrego", en: "Ship" },
-    label: { es: "En etapas chicas, con pruebas y seguimiento después de la puesta en marcha.", en: "In small steps, with testing and follow-up after go-live." },
+    label: { es: "En etapas, con entornos de prueba, migraciones versionadas y seguimiento.", en: "In stages, with test environments, versioned migrations and follow-up." },
   },
 ];
 
@@ -59,34 +60,37 @@ export const experience = [
   {
     id: "deheza",
     role: { es: "Analista Funcional y Desarrollador Full Stack", en: "Functional Analyst & Full Stack Developer" },
-    company: "Deheza S.A.",
-    caseStudy: "/casos/digitalizacion",
+    company: { es: "Deheza S.A. · red de estaciones de servicio", en: "Deheza S.A. · service station network" },
+    caseStudy: "/casos/contaminaciones",
     start: { es: "Jun 2026", en: "Jun 2026" },
     end: { es: "Presente", en: "Present" },
     current: true,
     accent: "bg-yellow",
     intro: {
-      es: "A cargo del desarrollo de la intranet corporativa: relevo, diseño y construyo los módulos de punta a punta.",
-      en: "In charge of developing the corporate intranet: I gather requirements for, design and build modules end to end.",
+      es: "Desarrollador de la intranet corporativa. Tomé una migración a React a medio hacer, la terminé y desde entonces relevo, diseño y construyo los módulos nuevos de punta a punta.",
+      en: "Developer of the corporate intranet. I took over a half-finished React migration, completed it, and since then I gather requirements for, design and build new modules end to end.",
     },
     bullets: {
       es: [
-        "Relevé procesos con distintas áreas de la empresa, documenté los requerimientos y los validé con los usuarios antes de implementar.",
-        "Digitalicé procesos que se gestionaban por mail y planillas, convirtiéndolos en circuitos con trazabilidad y permisos por rol.",
-        "Desarrollé módulos completos con React, PHP y MySQL, del modelo de datos a la interfaz.",
-        "Mejoré el rendimiento de reportes optimizando consultas SQL.",
-        "Preparé datos para tableros de Power BI e integré servicios externos mediante APIs REST.",
-        "Trabajé con entornos de desarrollo, pruebas y producción, control de versiones y pruebas automatizadas.",
+        "Relevé procesos con áreas como Operaciones, RR.HH., Finanzas y Legales, documenté los requerimientos y los validé con los usuarios antes de implementar.",
+        "Digitalicé la gestión de reclamos por contaminación de combustible, que se hacía por mail y Excel: hoy es un circuito en producción con etapas, aprobaciones, permisos por rol y datos para Power BI.",
+        "Reemplacé una herramienta low-code de auditorías de tienda por un módulo propio integrado a la intranet.",
+        "Migré el módulo de Capacitaciones a React e integré cursos e-learning (SCORM).",
+        "Bajé un reporte de ~40 segundos a instantáneo con índices y la reescritura de consultas SQL.",
+        "Integré servicios externos por API (WhatsApp, entre otros) con procesos automáticos de carga de datos para reportes.",
+        "Ordené la entrega en entornos de desarrollo, pruebas y producción, con migraciones versionadas, Docker y pruebas automatizadas.",
       ],
       en: [
-        "Gathered requirements with different teams, documented them and validated them with users before building.",
-        "Digitised processes run over email and spreadsheets into traceable workflows with role-based permissions.",
-        "Built complete modules with React, PHP and MySQL, from data model to UI.",
-        "Improved report performance by optimising SQL queries.",
-        "Prepared data for Power BI dashboards and integrated external services through REST APIs.",
-        "Worked across development, testing and production environments, with version control and automated tests.",
+        "Mapped processes with teams such as Operations, HR, Finance and Legal, documented the requirements and validated them with users before building.",
+        "Digitised fuel-contamination claims, previously handled by email and Excel: now a production workflow with stages, approvals, role-based permissions and Power BI data.",
+        "Replaced a low-code store-audit tool with our own module inside the intranet.",
+        "Migrated the Training module to React and integrated e-learning courses (SCORM).",
+        "Cut a report from ~40 seconds to instant with indexes and rewritten SQL queries.",
+        "Integrated external services via API (WhatsApp, among others) with automated data loads for reporting.",
+        "Set up delivery across development, testing and production, with versioned migrations, Docker and automated tests.",
       ],
     },
+    cvBullets: [0, 1, 2, 3, 4, 6],
   },
   {
     id: "entrevetas",
