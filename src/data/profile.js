@@ -26,8 +26,8 @@ export const profile = {
     en: "I understand the process, write it down and build the solution.",
   },
   summary: {
-    es: "Transformo procesos que viven en mails y planillas en sistemas web que usa toda una empresa. Hoy lo hago en Deheza S.A., una red de estaciones de servicio Shell, donde estoy a cargo del desarrollo de su plataforma de gestión interna: relevo con cada área, documento y construyo la solución completa con React, PHP y MySQL. Estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
-    en: "I turn processes that live in emails and spreadsheets into web systems a whole company uses. Today I do it at Deheza S.A., a network of Shell service stations, where I'm in charge of developing its internal management platform: I work with each team, document the process and build the whole solution with React, PHP and MySQL. I study a Software Development degree at UNSAM.",
+    es: "Analista funcional y desarrollador full stack en Deheza S.A., una red de estaciones de servicio Shell, donde estoy a cargo del desarrollo de su plataforma de gestión interna. Relevo los procesos con cada área, diseño la solución y la construyo de punta a punta con React, PHP y MySQL, hasta llevarla a producción. Estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
+    en: "Functional analyst and full stack developer at Deheza S.A., a network of Shell service stations, where I'm in charge of developing its internal management platform. I map processes with each team, design the solution and build it end to end with React, PHP and MySQL, all the way to production. I study a Software Development degree at UNSAM.",
   },
   // shorter version for the one-page CV header
   cvSummary: {
