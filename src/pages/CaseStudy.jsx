@@ -4,6 +4,11 @@ import { usePreferences } from "../context/preferences";
 import { caseStudy as cs } from "../data/caseStudy";
 import usePageMeta from "../hooks/usePageMeta";
 
+const STATUS = {
+  prod: { es: "En producción", en: "In production", cls: "bg-green" },
+  stage: { es: "En pruebas", en: "In testing", cls: "bg-yellow" },
+};
+
 function Chevron() {
   return (
     <span aria-hidden="true" className="hidden shrink-0 font-mono text-xl font-bold sm:block">
@@ -60,12 +65,9 @@ export default function CaseStudy() {
         <p className="mt-4 inline-block border-2 border-dashed border-line px-3 py-1.5 font-mono text-xs">{t(cs.note)}</p>
       </header>
 
-      <dl data-reveal className="card mt-12 grid grid-cols-2 lg:grid-cols-4">
+      <dl data-reveal className="card mt-12 grid grid-cols-2 gap-[2px] overflow-hidden bg-line sm:grid-cols-3 lg:grid-cols-5">
         {cs.facts.map((f, i) => (
-          <div
-            key={i}
-            className={`flex flex-col gap-1 p-5 ${i % 2 ? "border-l-2 border-line" : ""} ${i > 1 ? "border-t-2 border-line lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2" : ""}`}
-          >
+          <div key={i} className={`flex flex-col gap-1 bg-surface p-5 ${i === cs.facts.length - 1 && cs.facts.length % 2 ? "col-span-2 sm:col-span-1" : ""}`}>
             <dt className="order-2 text-sm text-muted">{t(f.label)}</dt>
             <dd className="order-1 font-mono text-lg font-bold break-words sm:text-xl">{t(f.value)}</dd>
           </div>
@@ -101,8 +103,8 @@ export default function CaseStudy() {
                   <Figure
                     title={L("Permisos por arquetipo de usuario", "Permissions by user archetype")}
                     caption={L(
-                      "Cada perfil combina qué puede hacer con hasta dónde llega. Ejemplo genérico.",
-                      "Each profile combines what it can do with how far it reaches. Generic example.",
+                      "Cada perfil combina qué puede hacer con hasta dónde llega. Esquema simplificado.",
+                      "Each profile combines what it can do with how far it reaches. Simplified scheme.",
                     )}
                   >
                     <div className="grid items-center gap-4 sm:grid-cols-[1fr_auto_1fr]">
@@ -178,6 +180,23 @@ export default function CaseStudy() {
         </div>
       </div>
 
+
+      <section data-reveal aria-labelledby="cs-more" className="mt-20 border-t-2 border-line pt-14">
+        <h2 id="cs-more" className="text-2xl sm:text-3xl">
+          {t(cs.more.title)}
+        </h2>
+        <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {cs.more.items.map((m) => (
+            <li key={t(m.title)} className="card flex flex-col p-5">
+              <span className={`on-accent w-fit border-2 border-line px-2 py-0.5 font-mono text-xs font-bold ${STATUS[m.status].cls}`}>
+                {STATUS[m.status][lang]}
+              </span>
+              <h3 className="mt-3 text-lg">{t(m.title)}</h3>
+              <p className="mt-2 text-muted">{t(m.text)}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <div data-reveal className="mt-16 flex flex-wrap gap-3">
         <Link viewTransition to="/contact" data-magnetic className="btn btn-primary">

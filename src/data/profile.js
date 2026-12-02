@@ -26,8 +26,13 @@ export const profile = {
     en: "I understand the process, write it down and build the solution.",
   },
   summary: {
-    es: "Trabajo junto a las áreas de negocio para entender cómo funcionan sus procesos, los documento y los transformo en software, del modelo de datos a la pantalla. Desarrollo con React, PHP y SQL, y estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
-    en: "I work with business teams to understand how their processes really work, document them and turn them into software, from the data model to the screen. I build with React, PHP and SQL, and study a Software Development degree at UNSAM.",
+    es: "Analista funcional y desarrollador full stack en Deheza S.A., una red de estaciones de servicio Shell, donde estoy a cargo del desarrollo de su plataforma de gestión interna. Relevo los procesos con cada área, diseño la solución y la construyo de punta a punta con React, PHP y MySQL, hasta llevarla a producción. Estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
+    en: "Functional analyst and full stack developer at Deheza S.A., a network of Shell service stations, where I'm in charge of developing its internal management platform. I map processes with each team, design the solution and build it end to end with React, PHP and MySQL, all the way to production. I study a Software Development degree at UNSAM.",
+  },
+  // shorter version for the one-page CV header
+  cvSummary: {
+    es: "Analista funcional y desarrollador full stack. En Deheza S.A. (red de estaciones de servicio Shell) estoy a cargo del desarrollo de la plataforma de gestión interna que usa toda la empresa: del relevamiento con las áreas a la solución en producción.",
+    en: "Functional analyst and full stack developer. At Deheza S.A. (a network of Shell service stations) I'm in charge of developing the internal management platform the whole company uses: from discovery with each team to the solution in production.",
   },
   pitch: {
     es: "Antes de programar lideré equipos en comercio y gastronomía. Eso me dejó algo que no se aprende en un tutorial: pensar el software como una herramienta para el negocio, hablar con usuarios reales y entregar bajo presión.",
@@ -36,22 +41,23 @@ export const profile = {
 };
 
 // "What I bring": value cards on the home page (no figures about employers)
+// "What I bring": value cards on the home page, each grounded in real work
 export const stats = [
   {
     value: { es: "Relevo", en: "Discover" },
-    label: { es: "Me siento con las áreas, entiendo el proceso real y valido antes de programar.", en: "I sit with the teams, understand the real process and validate before coding." },
+    label: { es: "Con Operaciones, RR.HH., Finanzas y Legales, entre otras áreas, antes de escribir una línea de código.", en: "With Operations, HR, Finance and Legal, among other teams, before writing any code." },
   },
   {
     value: { es: "Documento", en: "Document" },
-    label: { es: "Requerimientos, reglas de negocio y diseño por escrito, claros para todos.", en: "Requirements, business rules and design in writing, clear for everyone." },
+    label: { es: "Relevamientos y diseños por escrito, que presento y valido con cada área.", en: "Written requirements and designs that I present and validate with each team." },
   },
   {
     value: { es: "Construyo", en: "Build" },
-    label: { es: "La solución completa con React, PHP y SQL, del modelo de datos a la pantalla.", en: "The whole solution with React, PHP and SQL, from data model to screen." },
+    label: { es: "Módulos completos como reclamos de clientes o capacitaciones, del modelo de datos a la pantalla.", en: "Full modules like customer claims or training, from data model to screen." },
   },
   {
     value: { es: "Entrego", en: "Ship" },
-    label: { es: "En etapas chicas, con pruebas y seguimiento después de la puesta en marcha.", en: "In small steps, with testing and follow-up after go-live." },
+    label: { es: "En etapas, con entornos de prueba, migraciones versionadas y seguimiento.", en: "In stages, with test environments, versioned migrations and follow-up." },
   },
 ];
 
@@ -59,34 +65,42 @@ export const experience = [
   {
     id: "deheza",
     role: { es: "Analista Funcional y Desarrollador Full Stack", en: "Functional Analyst & Full Stack Developer" },
-    company: "Deheza S.A.",
-    caseStudy: "/casos/digitalizacion",
+    company: { es: "Deheza S.A. · red de estaciones de servicio Shell", en: "Deheza S.A. · Shell service station network" },
+    caseStudy: "/casos/contaminaciones",
     start: { es: "Jun 2026", en: "Jun 2026" },
     end: { es: "Presente", en: "Present" },
     current: true,
     accent: "bg-yellow",
     intro: {
-      es: "A cargo del desarrollo de la intranet corporativa: relevo, diseño y construyo los módulos de punta a punta.",
-      en: "In charge of developing the corporate intranet: I gather requirements for, design and build modules end to end.",
+      es: "A cargo del desarrollo de la plataforma web de gestión interna, usada por más de mil personas. Tomé una migración a React a medio hacer y casi sin documentación, la terminé y desde entonces relevo, diseño y construyo los módulos nuevos de punta a punta.",
+      en: "In charge of developing the internal management web platform, used by more than a thousand people. I took over a half-finished, barely documented React migration, completed it, and since then I gather requirements for, design and build new modules end to end.",
     },
     bullets: {
       es: [
-        "Relevé procesos con distintas áreas de la empresa, documenté los requerimientos y los validé con los usuarios antes de implementar.",
-        "Digitalicé procesos que se gestionaban por mail y planillas, convirtiéndolos en circuitos con trazabilidad y permisos por rol.",
-        "Desarrollé módulos completos con React, PHP y MySQL, del modelo de datos a la interfaz.",
-        "Mejoré el rendimiento de reportes optimizando consultas SQL.",
-        "Preparé datos para tableros de Power BI e integré servicios externos mediante APIs REST.",
-        "Trabajé con entornos de desarrollo, pruebas y producción, control de versiones y pruebas automatizadas.",
+        "Relevé procesos con Operaciones, RR.HH., Finanzas, Legales, Contabilidad y Medicina Laboral; documenté los requerimientos y los validé con los usuarios en reuniones antes de implementar.",
+        "Digitalicé la gestión de reclamos de clientes de toda la red, que se hacía por mail y planillas: hoy es un circuito en producción con etapas, aprobaciones por niveles, permisos por rol, trazabilidad completa y datos para Power BI.",
+        "Automaticé la sincronización entre la nómina de empleados y las cuentas de usuario, con una herramienta de carga propia para RR.HH.",
+        "Reemplacé una herramienta low-code de auditorías de tienda por un módulo propio integrado a la plataforma.",
+        "Migré Capacitaciones a React, integré cursos e-learning (SCORM) y desarrollé un motor de asignación de cursos por rol.",
+        "Hice una auditoría de seguridad de la aplicación y corregí las vulnerabilidades críticas en producción.",
+        "Bajé un reporte de ~40 segundos a instantáneo con índices y la reescritura de consultas SQL.",
+        "Integré servicios externos por API (analítica de video con IA y WhatsApp, entre otros) con procesos automáticos de carga de datos para reportes.",
+        "Ordené la entrega en entornos de desarrollo, pruebas y producción, con migraciones versionadas, Docker y pruebas automatizadas.",
       ],
       en: [
-        "Gathered requirements with different teams, documented them and validated them with users before building.",
-        "Digitised processes run over email and spreadsheets into traceable workflows with role-based permissions.",
-        "Built complete modules with React, PHP and MySQL, from data model to UI.",
-        "Improved report performance by optimising SQL queries.",
-        "Prepared data for Power BI dashboards and integrated external services through REST APIs.",
-        "Worked across development, testing and production environments, with version control and automated tests.",
+        "Mapped processes with Operations, HR, Finance, Legal, Accounting and Occupational Health; documented the requirements and validated them with users in meetings before building.",
+        "Digitised customer-claim management across the whole network, previously run by email and spreadsheets: now a production workflow with stages, tiered approvals, role-based permissions, full traceability and Power BI data.",
+        "Automated the sync between the employee payroll and user accounts, with an in-house upload tool for HR.",
+        "Replaced a low-code store-audit tool with our own module integrated into the platform.",
+        "Migrated Training to React, integrated e-learning courses (SCORM) and built a role-based course-assignment engine.",
+        "Ran a security audit of the application and fixed the critical vulnerabilities in production.",
+        "Cut a report from ~40 seconds to instant with indexes and rewritten SQL queries.",
+        "Integrated external services via API (AI video analytics and WhatsApp, among others) with automated data loads for reporting.",
+        "Set up delivery across development, testing and production, with versioned migrations, Docker and automated tests.",
       ],
     },
+    // PDF: claims, payroll, security, performance, integrations, environments
+    cvBullets: [1, 2, 5, 6, 7, 8],
   },
   {
     id: "entrevetas",
@@ -165,17 +179,8 @@ export const education = [
     school: "UNSAM · Universidad Nacional de San Martín",
     period: { es: "2025 – en curso", en: "2025 – in progress" },
     detail: {
-      es: "7 materias aprobadas, entre ellas Ingeniería de Requisitos, Ingeniería de Software, Base de Datos I y Programación I y II.",
-      en: "7 courses passed, including Requirements Engineering, Software Engineering, Databases I and Programming I & II.",
-    },
-  },
-  {
-    title: { es: "Tecnicatura en Programación Informática", en: "Programming Technician degree" },
-    school: "UNSAM",
-    period: { es: "2023 – 2025", en: "2023 – 2025" },
-    detail: {
-      es: "Bases de lógica algorítmica, estructuras de datos y paradigmas de programación.",
-      en: "Foundations in algorithms, data structures and programming paradigms.",
+      es: "Empecé en 2023 por la Tecnicatura en Programación Informática y me pasé a la Licenciatura. 7 materias aprobadas, entre ellas Ingeniería de Requisitos, Ingeniería de Software, Base de Datos I y Programación I y II.",
+      en: "I started in 2023 with the Programming Technician degree and moved to the B.Sc. 7 courses passed, including Requirements Engineering, Software Engineering, Databases I and Programming I & II.",
     },
   },
 ];

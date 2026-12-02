@@ -9,7 +9,7 @@ export default function CaseCallout({ compact = false }) {
   return (
     <Link
       viewTransition
-      to="/casos/digitalizacion"
+      to="/casos/contaminaciones"
       data-reveal
       className={`group card on-accent flex flex-col gap-4 bg-yellow transition-[transform,box-shadow] duration-200 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-lift sm:flex-row sm:items-center sm:justify-between ${compact ? "p-5" : "p-6 sm:p-8"}`}
     >

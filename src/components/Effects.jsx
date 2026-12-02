@@ -8,7 +8,7 @@ const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - 2 ** (-10 * t));
 /** Count a "600+"-style label up from 0 once it scrolls into view. */
 function countUp(el) {
   const target = el.dataset.count;
-  const m = target.match(/^(\D*)(\d[\d.]*)(.*)$/); // "1.150" uses a dot as thousands separator
+  const m = target.match(/^(\D*)(\d[\d.]*)(.*)$/); // e.g. "1.000": dot as thousands separator
   if (!m) return;
   const [, pre, num, post] = m;
   const end = Number(num.replace(/\./g, ""));
