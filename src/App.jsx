@@ -19,7 +19,8 @@ const router = createBrowserRouter(
         <Route path="about" element={<About />} />
         <Route path="projects" element={<Projects />} />
         <Route path="contact" element={<Contact />} />
-        <Route path="casos/reclamos" element={<CaseStudy />} />
+        <Route path="casos/digitalizacion" element={<CaseStudy />} />
+        <Route path="casos/reclamos" element={<Navigate to="/casos/digitalizacion" replace />} />
         {/* old URLs that may already be shared */}
         <Route path="detail" element={<Navigate to="/about" replace />} />
         <Route path="portfolio" element={<Navigate to="/projects" replace />} />

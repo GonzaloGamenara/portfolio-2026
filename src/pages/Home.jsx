@@ -85,17 +85,12 @@ export default function Home() {
           {stats.map((stat, i) => (
             <div
               key={i}
-              className={`flex flex-col gap-1 p-5 sm:p-6 ${i % 2 ? "border-l-2 border-line" : ""} ${i > 1 ? "border-t-2 border-line lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2" : ""}`}
+              className={`flex flex-col gap-2 p-5 sm:p-6 ${i % 2 ? "border-l-2 border-line" : ""} ${i > 1 ? "border-t-2 border-line lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2" : ""}`}
             >
-              <dt className="order-2 flex items-center gap-2 text-sm font-medium text-muted">
-                <span aria-hidden="true" className={`h-2.5 w-2.5 shrink-0 border-[1.5px] border-line ${statColors[i]}`} />
-                {t(stat.label)}
-              </dt>
-              <dd className="order-1 font-mono text-3xl font-bold tracking-tight tabular-nums sm:text-4xl">
-                <span aria-hidden="true" data-count={stat.value}>
-                  {stat.value}
-                </span>
-                <span className="sr-only">{stat.value}</span>
+              <dt className="order-2 text-sm leading-relaxed text-muted">{t(stat.label)}</dt>
+              <dd className="order-1 flex items-center gap-2.5 font-mono text-2xl font-bold tracking-tight sm:text-3xl">
+                <span aria-hidden="true" className={`h-3.5 w-3.5 shrink-0 border-2 border-line ${statColors[i]}`} />
+                {t(stat.value)}
               </dd>
             </div>
           ))}
