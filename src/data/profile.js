@@ -150,8 +150,8 @@ export const experience = [
     cvCompact: true, // one line on the CV, no bullets
     role: { es: "Encargado General", en: "Store Manager" },
     company: "Eneldo Dietética",
-    start: { es: "Mar 2020", en: "Mar 2020" },
-    end: { es: "Nov 2025", en: "Nov 2025" },
+    start: { es: "Oct 2023", en: "Oct 2023" },
+    end: { es: "Sep 2025", en: "Sep 2025" },
     accent: "bg-pink",
     bullets: {
       es: ["Gestión integral del local: equipo, caja, compras a proveedores y control de stock."],
