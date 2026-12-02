@@ -193,7 +193,8 @@
 }
 
 /* scroll reveal: only hidden once JS has armed it, so content never disappears without JS */
-[data-reveal] {
+/* transition only on the way in: hiding when JS arms must be instant (no fade-out on load) */
+html.js-reveal [data-reveal].is-in {
   transition:
     opacity 0.7s var(--ease-out-expo) var(--rd, 0ms),
     translate 0.8s var(--ease-out-expo) var(--rd, 0ms);

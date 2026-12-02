@@ -5,6 +5,7 @@ import usePageMeta from "../hooks/usePageMeta";
 import useProjectModal from "../hooks/useProjectModal";
 import ProjectCard from "../components/ProjectCard";
 import ProjectModal from "../components/ProjectModal";
+import CaseCallout from "../components/CaseCallout";
 
 export default function Projects() {
   const { t, s } = usePreferences();
@@ -41,6 +42,10 @@ export default function Projects() {
           })}
         </div>
       </header>
+
+      <div className="mb-12">
+        <CaseCallout compact />
+      </div>
 
       <section aria-live="polite">
         <p className="sr-only">{s.projects.count(visible.length)}</p>

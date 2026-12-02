@@ -51,14 +51,14 @@ try {
       .card{width:1080px;height:510px;background:#f7c236;border:5px solid #000;box-shadow:14px 14px 0 #000;display:flex;gap:56px;align-items:center;padding:48px}
       img{width:300px;height:375px;object-fit:cover;border:5px solid #000;background:#fca5d3;box-shadow:8px 8px 0 #000}
       h1{font-family:'Space Mono';font-size:68px;line-height:1;letter-spacing:-2px}
-      .role{font-size:34px;font-weight:700;margin-top:18px}
+      .role{font-size:28px;font-weight:700;margin-top:18px}
       .stack{font-size:24px;font-weight:500;margin-top:22px;line-height:1.4}
       .url{display:inline-block;margin-top:34px;font-family:'Space Mono';font-size:22px;background:#fff;border:4px solid #000;padding:8px 16px;box-shadow:5px 5px 0 #000}
     </style></head><body><div class="card">
       <img src="data:image/webp;base64,${photo}">
       <div><h1>Gonzalo<br>Gamenara</h1>
-      <p class="role">Full Stack Developer</p>
-      <p class="stack">PHP · Laravel · Node.js · MySQL · Azure<br>React · TypeScript · Next.js</p>
+      <p class="role">Analista Funcional &amp; Desarrollador Full Stack</p>
+      <p class="stack">Relevamiento de procesos · Documentación funcional<br>React · PHP · MySQL · Power BI</p>
       <span class="url">portafolio-blond-six.vercel.app</span></div>
     </div></body></html>`);
   await og.waitForLoadState("networkidle");

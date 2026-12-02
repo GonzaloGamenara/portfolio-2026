@@ -8,14 +8,15 @@ const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - 2 ** (-10 * t));
 /** Count a "600+"-style label up from 0 once it scrolls into view. */
 function countUp(el) {
   const target = el.dataset.count;
-  const m = target.match(/^(\D*)(\d+)(.*)$/);
+  const m = target.match(/^(\D*)(\d[\d.]*)(.*)$/); // "1.150" uses a dot as thousands separator
   if (!m) return;
   const [, pre, num, post] = m;
-  const end = Number(num);
+  const end = Number(num.replace(/\./g, ""));
+  const fmt = (v) => (num.includes(".") ? v.toLocaleString("es-AR") : String(v));
   const t0 = performance.now();
   const step = (now) => {
     const p = easeOutExpo(Math.min(1, (now - t0) / 1300));
-    el.textContent = `${pre}${Math.round(end * p)}${post}`;
+    el.textContent = `${pre}${fmt(Math.round(end * p))}${post}`;
     if (p < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
@@ -39,7 +40,7 @@ export default function Effects() {
     const root = document.documentElement;
     root.classList.add("js-reveal");
     const counters = [...document.querySelectorAll("[data-count]")];
-    counters.forEach((el) => (el.textContent = el.dataset.count.replace(/\d+/, "0")));
+    counters.forEach((el) => (el.textContent = el.dataset.count.replace(/\d[\d.]*/, "0")));
 
     const io = new IntersectionObserver(
       (entries) => {

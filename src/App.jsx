@@ -8,6 +8,7 @@ import Contact from "./pages/Contact";
 import CV from "./pages/CV";
 import NotFound from "./pages/NotFound";
 import Intro from "./components/Intro";
+import CaseStudy from "./pages/CaseStudy";
 
 // Data router (not <BrowserRouter>): required for <Link viewTransition> page transitions.
 const router = createBrowserRouter(
@@ -18,6 +19,7 @@ const router = createBrowserRouter(
         <Route path="about" element={<About />} />
         <Route path="projects" element={<Projects />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="casos/reclamos" element={<CaseStudy />} />
         {/* old URLs that may already be shared */}
         <Route path="detail" element={<Navigate to="/about" replace />} />
         <Route path="portfolio" element={<Navigate to="/projects" replace />} />
