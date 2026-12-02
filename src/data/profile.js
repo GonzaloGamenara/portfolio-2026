@@ -26,13 +26,13 @@ export const profile = {
     en: "I understand the process, write it down and build the solution.",
   },
   summary: {
-    es: "Analista funcional y desarrollador full stack en Deheza S.A., una red de estaciones de servicio Shell, donde estoy a cargo del desarrollo de su plataforma de gestión interna. Relevo los procesos con cada área, diseño la solución y la construyo de punta a punta con React, PHP y MySQL, hasta llevarla a producción. Estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
-    en: "Functional analyst and full stack developer at Deheza S.A., a network of Shell service stations, where I'm in charge of developing its internal management platform. I map processes with each team, design the solution and build it end to end with React, PHP and MySQL, all the way to production. I study a Software Development degree at UNSAM.",
+    es: "Analista funcional y desarrollador full stack en Shell (Deheza S.A., red de estaciones de servicio), donde estoy a cargo del desarrollo de la plataforma de gestión interna. Relevo los procesos con cada área, diseño la solución y la construyo de punta a punta con React, PHP y MySQL, hasta llevarla a producción. Estudio la Licenciatura en Desarrollo de Software en la UNSAM.",
+    en: "Functional analyst and full stack developer at Shell (Deheza S.A., service station network), where I'm in charge of developing the internal management platform. I map processes with each team, design the solution and build it end to end with React, PHP and MySQL, all the way to production. I study a Software Development degree at UNSAM.",
   },
   // shorter version for the one-page CV header
   cvSummary: {
-    es: "Analista funcional y desarrollador full stack. En Deheza S.A. (red de estaciones de servicio Shell) estoy a cargo del desarrollo de la plataforma de gestión interna que usa toda la empresa: del relevamiento con las áreas a la solución en producción.",
-    en: "Functional analyst and full stack developer. At Deheza S.A. (a network of Shell service stations) I'm in charge of developing the internal management platform the whole company uses: from discovery with each team to the solution in production.",
+    es: "Analista funcional y desarrollador full stack. En Shell (Deheza S.A., red de estaciones de servicio) estoy a cargo del desarrollo de la plataforma de gestión interna que usa toda la empresa: del relevamiento con las áreas a la solución en producción.",
+    en: "Functional analyst and full stack developer. At Shell (Deheza S.A., service station network) I'm in charge of developing the internal management platform the whole company uses: from discovery with each team to the solution in production.",
   },
   pitch: {
     es: "Antes de programar lideré equipos en comercio y gastronomía. Eso me dejó algo que no se aprende en un tutorial: pensar el software como una herramienta para el negocio, hablar con usuarios reales y entregar bajo presión.",
@@ -65,7 +65,7 @@ export const experience = [
   {
     id: "deheza",
     role: { es: "Analista Funcional y Desarrollador Full Stack", en: "Functional Analyst & Full Stack Developer" },
-    company: { es: "Deheza S.A. · red de estaciones de servicio Shell", en: "Deheza S.A. · Shell service station network" },
+    company: { es: "Shell · Deheza S.A. (red de estaciones de servicio)", en: "Shell · Deheza S.A. (service station network)" },
     caseStudy: "/casos/contaminaciones",
     start: { es: "Jun 2026", en: "Jun 2026" },
     end: { es: "Presente", en: "Present" },
