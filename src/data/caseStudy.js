@@ -9,8 +9,8 @@ export const caseStudy = {
     en: "Contamination claims: from email and Excel to a traceable workflow",
   },
   lead: {
-    es: "Cómo digitalicé la gestión de reclamos de clientes en una red de estaciones de servicio, como analista funcional y desarrollador.",
-    en: "How I digitised customer-claim management across a network of service stations, as functional analyst and developer.",
+    es: "Cómo digitalicé la gestión de reclamos de clientes en la red de estaciones de servicio Shell, como analista funcional y desarrollador.",
+    en: "How I digitised customer-claim management across the Shell service station network, as functional analyst and developer.",
   },
   note: {
     es: "Sin capturas, código, nombres ni montos: el sistema es interno. Los esquemas son propios y simplificados.",
