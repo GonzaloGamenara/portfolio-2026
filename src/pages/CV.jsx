@@ -1,7 +1,7 @@
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { ArrowLeft, Printer } from "lucide-react";
 import { usePreferences } from "../context/preferences";
-import { SITE_URL, certifications, education, experience, languages, profile, skills } from "../data/profile";
+import { SITE_URL, certifications, cvVariants, education, experience, languages, profile, skills } from "../data/profile";
 import { projects } from "../data/projects";
 import usePageMeta from "../hooks/usePageMeta";
 
@@ -19,7 +19,14 @@ export default function CV() {
   const { t, s, lang } = usePreferences();
   usePageMeta(`${s.meta.cv} · ${profile.name}`, s.meta.homeDesc);
   const L = (es, en) => (lang === "es" ? es : en);
-  const selected = projects.slice(0, 3);
+  const [params] = useSearchParams();
+  const v = cvVariants[params.get("v")];
+  const selected = v ? v.projects.map((slug) => projects.find((p) => p.slug === slug)).filter(Boolean) : projects.slice(0, 3);
+  const skillGroups = v ? v.skillsOrder.map((i) => skills[i]) : skills;
+  const jobBullets = (job) => {
+    const pick = v?.bullets[job.id] ?? job.cvBullets;
+    return job.cvCompact ? [] : pick ? pick.map((i) => t(job.bullets)[i]) : t(job.bullets);
+  };
 
   return (
     <main className="min-h-dvh bg-neutral-100 py-8 text-black print:bg-white print:py-0">
@@ -36,8 +43,8 @@ export default function CV() {
         <header className="flex items-start justify-between gap-6 border-b-[3px] border-black pb-4">
           <div>
             <h1 className="text-[30px] leading-none font-semibold tracking-tight">{profile.name}</h1>
-            <p className="mt-1.5 text-[15px] font-bold">{t(profile.role)}</p>
-            <p className="mt-1 max-w-[120mm] text-[11.5px]">{t(profile.cvSummary ?? profile.summary)}</p>
+            <p className="mt-1.5 text-[15px] font-bold">{t(v?.role ?? profile.role)}</p>
+            <p className="mt-1 max-w-[120mm] text-[11.5px]">{t(v?.summary ?? profile.cvSummary ?? profile.summary)}</p>
           </div>
           <ul className="shrink-0 space-y-0.5 text-right text-[11px]">
             <li>{profile.email}</li>
@@ -62,7 +69,7 @@ export default function CV() {
                     </div>
                     <p className="text-[11px] font-medium text-neutral-600">{t(job.company)}</p>
                     <ul className="mt-1 list-disc space-y-0.5 pl-4">
-                      {(job.cvCompact ? [] : job.cvBullets ? job.cvBullets.map((i) => t(job.bullets)[i]) : t(job.bullets)).map((b) => (
+                      {jobBullets(job).map((b) => (
                         <li key={b}>{b}</li>
                       ))}
                     </ul>
@@ -90,7 +97,7 @@ export default function CV() {
           <div className="flex flex-col gap-4">
             <Block title={L("Habilidades", "Skills")}>
               <div className="space-y-2">
-                {skills.map((g) => (
+                {skillGroups.map((g) => (
                   <div key={t(g.group)}>
                     <p className="font-bold">{t(g.group)}</p>
                     <p>{g.items.map((i) => t(i)).join(" · ")}</p>

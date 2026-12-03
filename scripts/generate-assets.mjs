@@ -31,13 +31,17 @@ try {
   await mkdir("public/cv", { recursive: true });
   const browser = await chromium.launch();
 
-  for (const lang of ["es", "en"]) {
-    const page = await browser.newPage();
-    await page.goto(`${BASE}/cv?lang=${lang}`, { waitUntil: "networkidle" });
-    await page.evaluate(() => document.fonts.ready);
-    await page.pdf({ path: `public/cv/Gonzalo-Gamenara-CV-${lang.toUpperCase()}.pdf`, format: "A4", printBackground: true });
-    await page.close();
-    console.log(`✓ CV ${lang}`);
+  // general CV (linked from the site) + targeted versions to send by hand
+  for (const [v, suffix] of [["", ""], ["analista", "-Analista"], ["fullstack", "-FullStack"]]) {
+    for (const lang of ["es", "en"]) {
+      const page = await browser.newPage();
+      await page.goto(`${BASE}/cv?lang=${lang}${v && `&v=${v}`}`, { waitUntil: "networkidle" });
+      await page.evaluate(() => document.fonts.ready);
+      const path = `public/cv/Gonzalo-Gamenara-CV${suffix}-${lang.toUpperCase()}.pdf`;
+      await page.pdf({ path, format: "A4", printBackground: true });
+      await page.close();
+      console.log(`✓ ${path}`);
+    }
   }
 
   const photo = (await readFile("src/assets/gonza.webp")).toString("base64");

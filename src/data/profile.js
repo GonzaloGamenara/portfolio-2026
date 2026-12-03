@@ -255,3 +255,29 @@ export const softSkills = {
   es: ["Resolución de problemas", "Liderazgo de equipos", "Comunicación con clientes", "Gestión del tiempo", "Aprendizaje rápido"],
   en: ["Problem solving", "Team leadership", "Client communication", "Time management", "Fast learner"],
 };
+
+// Targeted CV versions (/cv?v=analista | /cv?v=fullstack). Same facts, different emphasis.
+export const cvVariants = {
+  analista: {
+    file: "Analista",
+    role: { es: "Analista Funcional", en: "Functional Analyst" },
+    summary: {
+      es: "Analista funcional con perfil técnico. En Shell - Deheza S.A. relevo procesos con las áreas, los documento y valido con los usuarios, y llevo la solución a producción en la plataforma de gestión interna que usa toda la empresa.",
+      en: "Functional analyst with a technical background. At Shell - Deheza S.A. I map processes with each team, document and validate them with users, and take the solution to production on the internal management platform the whole company uses.",
+    },
+    bullets: { deheza: [0, 1, 2, 3, 4] },
+    skillsOrder: [0, 3, 2, 1],
+    projects: ["migra", "accidentes", "entrevetas"],
+  },
+  fullstack: {
+    file: "FullStack",
+    role: { es: "Desarrollador Full Stack", en: "Full Stack Developer" },
+    summary: {
+      es: "Desarrollador full stack (React, PHP, MySQL). En Shell - Deheza S.A. estoy a cargo del desarrollo de la plataforma de gestión interna que usa toda la empresa: módulos nuevos, integraciones por API, seguridad, rendimiento y entornos.",
+      en: "Full stack developer (React, PHP, MySQL). At Shell - Deheza S.A. I'm in charge of developing the internal management platform the whole company uses: new modules, API integrations, security, performance and environments.",
+    },
+    bullets: { deheza: [1, 4, 5, 6, 7, 8] },
+    skillsOrder: [1, 2, 3, 0],
+    projects: ["entrevetas", "migra", "titular"],
+  },
+};
