@@ -1,7 +1,19 @@
 # Gonzalo Gamenara — Portfolio
 
-Portfolio personal (ES/EN, modo claro/oscuro) hecho con **React 19, Vite, Tailwind CSS v4 y React Router**.
-Live: https://portafolio-blond-six.vercel.app
+Portfolio personal de un analista funcional y desarrollador full stack. Estilo neo-brutalista, en español e inglés, con modo claro y oscuro.
+
+**[Ver en vivo](https://portafolio-blond-six.vercel.app)**
+
+![Portfolio](public/og-image.png)
+
+**Stack:** React 19 · Vite · Tailwind CSS v4 · React Router 7 · Playwright (para generar el CV en PDF).
+
+**Lo que tiene:**
+- Intro animada con keyframes y View Transitions entre páginas.
+- Caso de estudio de trabajo profesional, con esquemas propios.
+- CV generado desde los mismos datos del sitio: página `/cv` y PDFs en ES/EN, en versión general, analista y full stack.
+- Accesibilidad WCAG AA verificada con axe, en modo claro y oscuro.
+- SEO: Open Graph, JSON-LD, sitemap.
 
 ## Desarrollo
 
@@ -10,7 +22,7 @@ npm install
 npm run dev      # servidor local
 npm run lint     # ESLint
 npm run build    # build de producción en dist/
-npm run assets   # regenera CV en PDF (ES/EN), og-image y apple-touch-icon (requiere build previo + Playwright)
+npm run assets   # regenera los CV en PDF (general, Analista y FullStack; ES/EN), og-image y apple-touch-icon (requiere build previo + Playwright)
 ```
 
 ## Dónde editar el contenido
@@ -29,9 +41,8 @@ Capturas de proyectos: `public/projects/*.webp` (960px de ancho). Videos: `publi
 
 ## Formulario de contacto
 
-Por defecto abre el cliente de correo del visitante con el mensaje armado. Para recibir los mensajes
-directamente, creá un formulario en [Formspree](https://formspree.io) (o similar que acepte JSON) y
-definí `VITE_CONTACT_ENDPOINT` en las variables de entorno de Vercel (ver `.env.example`).
+Envía los mensajes a [Formspree](https://formspree.io). El endpoint está en `src/pages/Contact.jsx`
+y se puede reemplazar con la variable `VITE_CONTACT_ENDPOINT`. Si el envío falla, muestra el email como alternativa.
 
 ## Deploy
 
