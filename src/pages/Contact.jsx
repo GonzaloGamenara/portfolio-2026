@@ -7,9 +7,9 @@ import { cvFile } from "../data/ui";
 import usePageMeta from "../hooks/usePageMeta";
 import { GitHubIcon, LinkedInIcon } from "../components/Icons";
 
-// Optional: set VITE_CONTACT_ENDPOINT (e.g. a Formspree form URL) to receive messages directly.
-// Without it, the form opens the visitor's email client with everything pre-filled.
-const ENDPOINT = import.meta.env.VITE_CONTACT_ENDPOINT;
+// Messages go to Formspree (override with VITE_CONTACT_ENDPOINT).
+// If the request fails, the error state offers a mailto link.
+const ENDPOINT = import.meta.env.VITE_CONTACT_ENDPOINT || "https://formspree.io/f/xzdyroqg";
 
 const field =
   "w-full border-2 border-line bg-surface px-4 py-3 text-ink shadow-sm transition-shadow placeholder:text-faint focus:shadow-card focus:outline-none";
