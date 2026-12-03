@@ -49,7 +49,7 @@ export default function CV() {
           <ul className="shrink-0 space-y-0.5 text-right text-[11px]">
             <li>{profile.email}</li>
             <li>{t(profile.location)}</li>
-            <li>linkedin.com/in/gonzalo-gamenara-6bb130238</li>
+            <li>linkedin.com/in/gonzalo-gamenara</li>
             <li>github.com/GonzaloGamenara</li>
             <li className="font-bold">{SITE_URL.replace("https://", "")}</li>
           </ul>

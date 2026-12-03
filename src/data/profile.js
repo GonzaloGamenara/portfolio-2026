@@ -7,7 +7,7 @@ export const profile = {
   name: "Gonzalo Gamenara",
   initials: "GG",
   email: "gonzagamenara@gmail.com",
-  linkedin: "https://www.linkedin.com/in/gonzalo-gamenara-6bb130238/",
+  linkedin: "https://www.linkedin.com/in/gonzalo-gamenara/",
   github: "https://github.com/GonzaloGamenara",
   location: {
     es: "San Martín, Buenos Aires, Argentina",
